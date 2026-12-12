@@ -1,0 +1,21 @@
+# Python and Jupyter
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local credentials
+.env
+.env.*
+/.agents/
+/.aws/
+/.codex/
+
+# Local datasets and notebook outputs
+/data/*
+!/data/README.md
+!/data/amazon_synthetic.csv
+!/data/thomann_labels.csv
+/text_sentiment/results/

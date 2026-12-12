@@ -1,0 +1,79 @@
+{
+  "run_id": "20261203T080019Z-835019fb",
+  "random_seed": 42,
+  "folds": 5,
+  "epochs": 15,
+  "cv_group": "asin",
+  "input_column": "reviewText",
+  "classes": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "base_majority_class": "positive",
+  "models": {
+    "logistic_sgd": {
+      "loss": "log_loss",
+      "alpha": 0.0001,
+      "learning_rate": "constant",
+      "eta0": 0.05,
+      "average": true,
+      "shuffle": false,
+      "random_state": 42
+    },
+    "mlp": {
+      "hidden_layer_sizes": [
+        48
+      ],
+      "solver": "adam",
+      "batch_size": 128,
+      "alpha": 0.0001,
+      "learning_rate_init": 0.001,
+      "shuffle": false,
+      "random_state": 42
+    }
+  },
+  "variants": [
+    "base",
+    "manual",
+    "ai",
+    "combined",
+    "ai_matched"
+  ],
+  "noise_levels": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 15000,
+    "sublinear_tf": true,
+    "dtype": "float32"
+  },
+  "source_sha256": {
+    "amazon_train.csv": "6ba5050ded9574c0f3afb403f2e87304a70dc0e03b07e6d7031047886c8c7a8b",
+    "amazon_test.csv": "758da5e44549a3711a5cef13e0cc50e0fcfdaa1e77ed7fdaa0c7cb527a389257",
+    "thomann_reviews.csv": "d2b194d83b2b7fcdbcb3c4f850215487017398b0eefbbaced4d22ced82eda7b3",
+    "thomann_labels.csv": "73f9bcd8ffcdbde9ceb304b0a54d74a215d9ad885bcd61c366c451bf60cc8ae3",
+    "amazon_synthetic.csv": "906adeb9ea30f9aefc5e66a798da219b9b7f85c7f739e89e74b2fa29f7c9d065",
+    "generation_plan.csv": "df5a8a7fe9a090a5cbbe7f6dbd4a6a77916bacd9b3a113d6afeaf7c192d5bd18"
+  },
+  "threads": 1,
+  "platform": "Linux-6.19.14-108.fc42.x86_64-x86_64-with-glibc2.41",
+  "python": "3.13.13",
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "3.1.1",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.5.3",
+    "psutil": "7.2.2",
+    "threadpoolctl": "3.6.0"
+  }
+}
