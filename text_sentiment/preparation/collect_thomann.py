@@ -5,7 +5,7 @@ from datetime import date
 
 # ========== НАСТРОЙКИ ==========
 
-DATA = Path(__file__).resolve().parents[2] / "data"
+DATA = Path(__file__).resolve().parents[1] / "data"
 INPUT_FILE = DATA / "input.txt"
 OUTPUT_FILE = DATA / "thomann_reviews.csv"
 

@@ -1,0 +1,7329 @@
+[
+  {
+    "source_group": "freepats_monophon_0001",
+    "clean_path": "monophon/Clean/freepats_monophon_0001.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/A#5_s6_03.flac",
+        "midi_source": 82,
+        "midi_target": 82,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0002",
+    "clean_path": "monophon/Clean/freepats_monophon_0002.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_03.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0003",
+    "clean_path": "monophon/Clean/freepats_monophon_0003.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C2_s1_02.flac",
+        "midi_source": 36,
+        "midi_target": 36,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0004",
+    "clean_path": "monophon/Clean/freepats_monophon_0004.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E3_s3_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0005",
+    "clean_path": "monophon/Clean/freepats_monophon_0005.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C#4_s5_02.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0006",
+    "clean_path": "monophon/Clean/freepats_monophon_0006.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0007",
+    "clean_path": "monophon/Clean/freepats_monophon_0007.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_04.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0008",
+    "clean_path": "monophon/Clean/freepats_monophon_0008.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/A#5_s6_04.flac",
+        "midi_source": 82,
+        "midi_target": 82,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0009",
+    "clean_path": "monophon/Clean/freepats_monophon_0009.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/A#5_s6_01.flac",
+        "midi_source": 82,
+        "midi_target": 82,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0010",
+    "clean_path": "monophon/Clean/freepats_monophon_0010.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_02.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0011",
+    "clean_path": "monophon/Clean/freepats_monophon_0011.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_02.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0012",
+    "clean_path": "monophon/Clean/freepats_monophon_0012.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E3_s3_soft_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0013",
+    "clean_path": "monophon/Clean/freepats_monophon_0013.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0014",
+    "clean_path": "monophon/Clean/freepats_monophon_0014.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/B4_s6_01.flac",
+        "midi_source": 71,
+        "midi_target": 71,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0015",
+    "clean_path": "monophon/Clean/freepats_monophon_0015.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_01.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0016",
+    "clean_path": "monophon/Clean/freepats_monophon_0016.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_01.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0017",
+    "clean_path": "monophon/Clean/freepats_monophon_0017.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_02.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0018",
+    "clean_path": "monophon/Clean/freepats_monophon_0018.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C#4_s5_01.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0019",
+    "clean_path": "monophon/Clean/freepats_monophon_0019.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0020",
+    "clean_path": "monophon/Clean/freepats_monophon_0020.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/G3_s4_soft_02.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0021",
+    "clean_path": "monophon/Clean/freepats_monophon_0021.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/G3_s4_soft_03.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0022",
+    "clean_path": "monophon/Clean/freepats_monophon_0022.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C5_s6_04.flac",
+        "midi_source": 71,
+        "midi_target": 71,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0023",
+    "clean_path": "monophon/Clean/freepats_monophon_0023.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/B3_s5_soft_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0024",
+    "clean_path": "monophon/Clean/freepats_monophon_0024.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/G#5_s6_02.flac",
+        "midi_source": 80,
+        "midi_target": 80,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0025",
+    "clean_path": "monophon/Clean/freepats_monophon_0025.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C#4_s5_soft_01.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0026",
+    "clean_path": "monophon/Clean/freepats_monophon_0026.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C#6_s6_02.flac",
+        "midi_source": 85,
+        "midi_target": 85,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0027",
+    "clean_path": "monophon/Clean/freepats_monophon_0027.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_soft_04.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0028",
+    "clean_path": "monophon/Clean/freepats_monophon_0028.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_04.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0029",
+    "clean_path": "monophon/Clean/freepats_monophon_0029.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_03.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0030",
+    "clean_path": "monophon/Clean/freepats_monophon_0030.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E3_s3_soft_01.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0031",
+    "clean_path": "monophon/Clean/freepats_monophon_0031.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C#4_s5_04.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0032",
+    "clean_path": "monophon/Clean/freepats_monophon_0032.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_01.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0033",
+    "clean_path": "monophon/Clean/freepats_monophon_0033.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E3_s3_soft_04.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0034",
+    "clean_path": "monophon/Clean/freepats_monophon_0034.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0035",
+    "clean_path": "monophon/Clean/freepats_monophon_0035.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/B4_s6_02.flac",
+        "midi_source": 71,
+        "midi_target": 71,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0036",
+    "clean_path": "monophon/Clean/freepats_monophon_0036.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C2_s1_03.flac",
+        "midi_source": 36,
+        "midi_target": 36,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0037",
+    "clean_path": "monophon/Clean/freepats_monophon_0037.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_soft_03.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0038",
+    "clean_path": "monophon/Clean/freepats_monophon_0038.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_soft_03.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0039",
+    "clean_path": "monophon/Clean/freepats_monophon_0039.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C5_s6_01.flac",
+        "midi_source": 71,
+        "midi_target": 71,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0040",
+    "clean_path": "monophon/Clean/freepats_monophon_0040.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_soft_04.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0041",
+    "clean_path": "monophon/Clean/freepats_monophon_0041.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_04.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0042",
+    "clean_path": "monophon/Clean/freepats_monophon_0042.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_04.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0043",
+    "clean_path": "monophon/Clean/freepats_monophon_0043.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E3_s3_01.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0044",
+    "clean_path": "monophon/Clean/freepats_monophon_0044.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_soft_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0045",
+    "clean_path": "monophon/Clean/freepats_monophon_0045.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C#4_s5_03.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0046",
+    "clean_path": "monophon/Clean/freepats_monophon_0046.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_soft_02.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0047",
+    "clean_path": "monophon/Clean/freepats_monophon_0047.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/G#5_s6_01.flac",
+        "midi_source": 80,
+        "midi_target": 80,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0048",
+    "clean_path": "monophon/Clean/freepats_monophon_0048.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E3_s3_soft_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0049",
+    "clean_path": "monophon/Clean/freepats_monophon_0049.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_soft_03.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0050",
+    "clean_path": "monophon/Clean/freepats_monophon_0050.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C#4_s5_soft_02.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0051",
+    "clean_path": "monophon/Clean/freepats_monophon_0051.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/G3_s4_04.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0052",
+    "clean_path": "monophon/Clean/freepats_monophon_0052.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_02.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0053",
+    "clean_path": "monophon/Clean/freepats_monophon_0053.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_03.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0054",
+    "clean_path": "monophon/Clean/freepats_monophon_0054.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/B3_s5_soft_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0055",
+    "clean_path": "monophon/Clean/freepats_monophon_0055.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C2_s1_04.flac",
+        "midi_source": 36,
+        "midi_target": 36,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0056",
+    "clean_path": "monophon/Clean/freepats_monophon_0056.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/F5_s6_03.flac",
+        "midi_source": 77,
+        "midi_target": 77,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0057",
+    "clean_path": "monophon/Clean/freepats_monophon_0057.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/G3_s4_03.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0058",
+    "clean_path": "monophon/Clean/freepats_monophon_0058.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/G3_s4_02.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0059",
+    "clean_path": "monophon/Clean/freepats_monophon_0059.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_soft_04.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0060",
+    "clean_path": "monophon/Clean/freepats_monophon_0060.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C2_s1_soft_01.flac",
+        "midi_source": 36,
+        "midi_target": 36,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0061",
+    "clean_path": "monophon/Clean/freepats_monophon_0061.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_01.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0062",
+    "clean_path": "monophon/Clean/freepats_monophon_0062.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C2_s1_soft_03.flac",
+        "midi_source": 36,
+        "midi_target": 36,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0063",
+    "clean_path": "monophon/Clean/freepats_monophon_0063.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E3_s3_04.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0064",
+    "clean_path": "monophon/Clean/freepats_monophon_0064.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_02.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0065",
+    "clean_path": "monophon/Clean/freepats_monophon_0065.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0066",
+    "clean_path": "monophon/Clean/freepats_monophon_0066.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/A#5_s6_02.flac",
+        "midi_source": 82,
+        "midi_target": 82,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0067",
+    "clean_path": "monophon/Clean/freepats_monophon_0067.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_01.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0068",
+    "clean_path": "monophon/Clean/freepats_monophon_0068.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_soft_01.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0069",
+    "clean_path": "monophon/Clean/freepats_monophon_0069.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_03.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0070",
+    "clean_path": "monophon/Clean/freepats_monophon_0070.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/F5_s6_02.flac",
+        "midi_source": 77,
+        "midi_target": 77,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0071",
+    "clean_path": "monophon/Clean/freepats_monophon_0071.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/G3_s4_soft_01.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0072",
+    "clean_path": "monophon/Clean/freepats_monophon_0072.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C2_s1_soft_04.flac",
+        "midi_source": 36,
+        "midi_target": 36,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0073",
+    "clean_path": "monophon/Clean/freepats_monophon_0073.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0074",
+    "clean_path": "monophon/Clean/freepats_monophon_0074.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C#6_s6_01.flac",
+        "midi_source": 85,
+        "midi_target": 85,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0075",
+    "clean_path": "monophon/Clean/freepats_monophon_0075.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_soft_02.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0076",
+    "clean_path": "monophon/Clean/freepats_monophon_0076.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_02.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0077",
+    "clean_path": "monophon/Clean/freepats_monophon_0077.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_soft_01.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0078",
+    "clean_path": "monophon/Clean/freepats_monophon_0078.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/B4_s6_04.flac",
+        "midi_source": 71,
+        "midi_target": 71,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0079",
+    "clean_path": "monophon/Clean/freepats_monophon_0079.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0080",
+    "clean_path": "monophon/Clean/freepats_monophon_0080.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0081",
+    "clean_path": "monophon/Clean/freepats_monophon_0081.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/B3_s5_04.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0082",
+    "clean_path": "monophon/Clean/freepats_monophon_0082.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_soft_01.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0083",
+    "clean_path": "monophon/Clean/freepats_monophon_0083.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_soft_01.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0084",
+    "clean_path": "monophon/Clean/freepats_monophon_0084.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_soft_02.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0085",
+    "clean_path": "monophon/Clean/freepats_monophon_0085.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_soft_03.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0086",
+    "clean_path": "monophon/Clean/freepats_monophon_0086.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C#4_s5_soft_04.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0087",
+    "clean_path": "monophon/Clean/freepats_monophon_0087.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_03.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0088",
+    "clean_path": "monophon/Clean/freepats_monophon_0088.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/B3_s5_soft_01.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0089",
+    "clean_path": "monophon/Clean/freepats_monophon_0089.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_01.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0090",
+    "clean_path": "monophon/Clean/freepats_monophon_0090.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/F5_s6_01.flac",
+        "midi_source": 77,
+        "midi_target": 77,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0091",
+    "clean_path": "monophon/Clean/freepats_monophon_0091.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/D5_s6_soft_01.flac",
+        "midi_source": 74,
+        "midi_target": 74,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0092",
+    "clean_path": "monophon/Clean/freepats_monophon_0092.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C#6_s6_03.flac",
+        "midi_source": 85,
+        "midi_target": 85,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0093",
+    "clean_path": "monophon/Clean/freepats_monophon_0093.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C#4_s5_soft_03.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0094",
+    "clean_path": "monophon/Clean/freepats_monophon_0094.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_03.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0095",
+    "clean_path": "monophon/Clean/freepats_monophon_0095.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_soft_03.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0096",
+    "clean_path": "monophon/Clean/freepats_monophon_0096.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/G#5_s6_03.flac",
+        "midi_source": 80,
+        "midi_target": 80,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0097",
+    "clean_path": "monophon/Clean/freepats_monophon_0097.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_03.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0098",
+    "clean_path": "monophon/Clean/freepats_monophon_0098.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C5_s6_03.flac",
+        "midi_source": 71,
+        "midi_target": 71,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0099",
+    "clean_path": "monophon/Clean/freepats_monophon_0099.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_soft_02.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0100",
+    "clean_path": "monophon/Clean/freepats_monophon_0100.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_03.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0101",
+    "clean_path": "monophon/Clean/freepats_monophon_0101.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/G3_s4_01.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0102",
+    "clean_path": "monophon/Clean/freepats_monophon_0102.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_soft_04.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0103",
+    "clean_path": "monophon/Clean/freepats_monophon_0103.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/F5_s6_04.flac",
+        "midi_source": 77,
+        "midi_target": 77,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0104",
+    "clean_path": "monophon/Clean/freepats_monophon_0104.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C2_s1_soft_02.flac",
+        "midi_source": 36,
+        "midi_target": 36,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0105",
+    "clean_path": "monophon/Clean/freepats_monophon_0105.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/B4_s6_03.flac",
+        "midi_source": 71,
+        "midi_target": 71,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0106",
+    "clean_path": "monophon/Clean/freepats_monophon_0106.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/B3_s5_soft_04.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0107",
+    "clean_path": "monophon/Clean/freepats_monophon_0107.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C#6_s6_04.flac",
+        "midi_source": 85,
+        "midi_target": 85,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0108",
+    "clean_path": "monophon/Clean/freepats_monophon_0108.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/D5_s6_01.flac",
+        "midi_source": 74,
+        "midi_target": 74,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0109",
+    "clean_path": "monophon/Clean/freepats_monophon_0109.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_04.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0110",
+    "clean_path": "monophon/Clean/freepats_monophon_0110.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/B3_s5_01.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0111",
+    "clean_path": "monophon/Clean/freepats_monophon_0111.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C5_s6_02.flac",
+        "midi_source": 71,
+        "midi_target": 71,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0112",
+    "clean_path": "monophon/Clean/freepats_monophon_0112.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/G#5_s6_04.flac",
+        "midi_source": 80,
+        "midi_target": 80,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0113",
+    "clean_path": "monophon/Clean/freepats_monophon_0113.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/B3_s5_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0114",
+    "clean_path": "monophon/Clean/freepats_monophon_0114.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0115",
+    "clean_path": "monophon/Clean/freepats_monophon_0115.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/D5_s6_03.flac",
+        "midi_source": 74,
+        "midi_target": 74,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0116",
+    "clean_path": "monophon/Clean/freepats_monophon_0116.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C2_s1_01.flac",
+        "midi_source": 36,
+        "midi_target": 36,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0117",
+    "clean_path": "monophon/Clean/freepats_monophon_0117.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_soft_02.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0118",
+    "clean_path": "monophon/Clean/freepats_monophon_0118.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/D5_s6_02.flac",
+        "midi_source": 74,
+        "midi_target": 74,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0119",
+    "clean_path": "monophon/Clean/freepats_monophon_0119.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E3_s3_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0120",
+    "clean_path": "monophon/Clean/freepats_monophon_0120.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_soft_01.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0121",
+    "clean_path": "monophon/Clean/freepats_monophon_0121.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/A#5_s6_03.flac",
+        "midi_source": 82,
+        "midi_target": 83,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0122",
+    "clean_path": "monophon/Clean/freepats_monophon_0122.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_03.flac",
+        "midi_source": 48,
+        "midi_target": 49,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0123",
+    "clean_path": "monophon/Clean/freepats_monophon_0123.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C2_s1_02.flac",
+        "midi_source": 36,
+        "midi_target": 37,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0124",
+    "clean_path": "monophon/Clean/freepats_monophon_0124.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/E3_s3_03.flac",
+        "midi_source": 52,
+        "midi_target": 53,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_monophon_0125",
+    "clean_path": "monophon/Clean/freepats_monophon_0125.wav",
+    "mode": "monophon",
+    "chord": null,
+    "notes": [
+      {
+        "path": "samples/bridge/C#4_s5_02.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 0,
+        "gain": 1.0
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0001",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0001.wav",
+    "mode": "polyphon",
+    "chord": "E major",
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_soft_03.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 0.9625547445760282
+      },
+      {
+        "path": "samples/bridge/C3_s2_04.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 323,
+        "gain": 0.8667891679630816
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 645,
+        "gain": 0.8090848292535442
+      },
+      {
+        "path": "samples/bridge/G3_s4_01.flac",
+        "midi_source": 55,
+        "midi_target": 56,
+        "offset_samples": 968,
+        "gain": 1.0889437402385802
+      },
+      {
+        "path": "samples/bridge/B3_s5_01.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 1290,
+        "gain": 0.984750892100555
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 1613,
+        "gain": 1.0004179100413455
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0002",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0002.wav",
+    "mode": "polyphon",
+    "chord": "E minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.9784625102296123
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 142,
+        "gain": 0.952408490438593
+      },
+      {
+        "path": "samples/bridge/G3_s4_02.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 284,
+        "gain": 1.0521130372475553
+      },
+      {
+        "path": "samples/bridge/E3_s3_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 426,
+        "gain": 0.9447250442213562
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_04.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 568,
+        "gain": 0.8472023608482062
+      },
+      {
+        "path": "samples/bridge/E2_s1_01.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 710,
+        "gain": 1.1847590658198057
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0003",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0003.wav",
+    "mode": "polyphon",
+    "chord": "A major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.9063479845838078
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_03.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 335,
+        "gain": 1.1115003615863177
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 670,
+        "gain": 1.0867560756635983
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 1005,
+        "gain": 0.9088966247380637
+      },
+      {
+        "path": "samples/bridge/A2_s2_04.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 1340,
+        "gain": 0.8385563848613997
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0004",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0004.wav",
+    "mode": "polyphon",
+    "chord": "A minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.8809453459180921
+      },
+      {
+        "path": "samples/bridge/C#4_s5_04.flac",
+        "midi_source": 61,
+        "midi_target": 60,
+        "offset_samples": 249,
+        "gain": 1.0316878275767585
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_01.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 498,
+        "gain": 0.8707091131756928
+      },
+      {
+        "path": "samples/bridge/E3_s3_04.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 747,
+        "gain": 1.103407811934084
+      },
+      {
+        "path": "samples/bridge/A2_s2_soft_03.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 996,
+        "gain": 1.0877851823803746
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0005",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0005.wav",
+    "mode": "polyphon",
+    "chord": "D major",
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 1.0336391875650943
+      },
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 310,
+        "gain": 0.8337777284559557
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_02.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 619,
+        "gain": 0.9663229608682439
+      },
+      {
+        "path": "samples/bridge/G4_s6_04.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 929,
+        "gain": 0.9975963276978076
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0006",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0006.wav",
+    "mode": "polyphon",
+    "chord": "D minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_02.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 0,
+        "gain": 0.8413611870890207
+      },
+      {
+        "path": "samples/bridge/C#4_s5_02.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 205,
+        "gain": 1.0350578288710848
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_01.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 409,
+        "gain": 1.1700480473507189
+      },
+      {
+        "path": "samples/bridge/D3_s3_02.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 614,
+        "gain": 1.032424455880158
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0007",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0007.wav",
+    "mode": "polyphon",
+    "chord": "G major",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_02.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 0,
+        "gain": 0.809121548411879
+      },
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 297,
+        "gain": 0.9929213747771601
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 593,
+        "gain": 1.1130940909001144
+      },
+      {
+        "path": "samples/bridge/D3_s3_01.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 890,
+        "gain": 0.9946633323352642
+      },
+      {
+        "path": "samples/bridge/C3_s2_01.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 1187,
+        "gain": 0.9962827977418084
+      },
+      {
+        "path": "samples/bridge/A2_s2_soft_04.flac",
+        "midi_source": 45,
+        "midi_target": 43,
+        "offset_samples": 1483,
+        "gain": 1.0286912209504302
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0008",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0008.wav",
+    "mode": "polyphon",
+    "chord": "C major",
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_soft_03.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 0,
+        "gain": 0.9326275989370209
+      },
+      {
+        "path": "samples/bridge/E3_s3_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 255,
+        "gain": 1.008268960988615
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_03.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 510,
+        "gain": 0.8086448319521322
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_04.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 766,
+        "gain": 1.1305167696777432
+      },
+      {
+        "path": "samples/bridge/E4_s6_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 1021,
+        "gain": 0.8560996355994444
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0009",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0009.wav",
+    "mode": "polyphon",
+    "chord": "B minor",
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_03.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 0,
+        "gain": 1.0688960372159246
+      },
+      {
+        "path": "samples/bridge/G3_s4_01.flac",
+        "midi_source": 55,
+        "midi_target": 54,
+        "offset_samples": 284,
+        "gain": 0.9124935135356034
+      },
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 567,
+        "gain": 1.0907978457147531
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_02.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 851,
+        "gain": 1.1074589967670627
+      },
+      {
+        "path": "samples/bridge/G4_s6_02.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 1135,
+        "gain": 1.166404738055043
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0010",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0010.wav",
+    "mode": "polyphon",
+    "chord": "F major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_02.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 0,
+        "gain": 1.0219409877565933
+      },
+      {
+        "path": "samples/bridge/B3_s5_01.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 169,
+        "gain": 0.9483689135449755
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_01.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 339,
+        "gain": 1.1233005888257206
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_03.flac",
+        "midi_source": 52,
+        "midi_target": 53,
+        "offset_samples": 508,
+        "gain": 0.9268555571290862
+      },
+      {
+        "path": "samples/bridge/C3_s2_02.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 678,
+        "gain": 0.9163671352560475
+      },
+      {
+        "path": "samples/bridge/F2_s1_soft_04.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 847,
+        "gain": 1.006022851692686
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0011",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0011.wav",
+    "mode": "polyphon",
+    "chord": "A sus2",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_03.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 0.8658431270328073
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_01.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 418,
+        "gain": 0.9740388240012152
+      },
+      {
+        "path": "samples/bridge/B3_s5_01.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 837,
+        "gain": 1.1969502256223348
+      },
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 1255,
+        "gain": 1.0994432077827796
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 1674,
+        "gain": 1.15631699635141
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0012",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0012.wav",
+    "mode": "polyphon",
+    "chord": "D sus4",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_04.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 0,
+        "gain": 0.9263716207323172
+      },
+      {
+        "path": "samples/bridge/C#4_s5_01.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 271,
+        "gain": 1.0646645052671044
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_01.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 543,
+        "gain": 0.949463091549484
+      },
+      {
+        "path": "samples/bridge/D3_s3_soft_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 814,
+        "gain": 1.0987158445396104
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0013",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0013.wav",
+    "mode": "polyphon",
+    "chord": "E major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.896388230002274
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_04.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 181,
+        "gain": 0.8491031729645945
+      },
+      {
+        "path": "samples/bridge/G3_s4_01.flac",
+        "midi_source": 55,
+        "midi_target": 56,
+        "offset_samples": 362,
+        "gain": 0.8613137266497977
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 542,
+        "gain": 0.8717073232630956
+      },
+      {
+        "path": "samples/bridge/C3_s2_03.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 723,
+        "gain": 1.1498248163349858
+      },
+      {
+        "path": "samples/bridge/E2_s1_soft_01.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 904,
+        "gain": 0.8785738662858293
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0014",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0014.wav",
+    "mode": "polyphon",
+    "chord": "E minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_03.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.188730570424387
+      },
+      {
+        "path": "samples/bridge/B3_s5_04.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 362,
+        "gain": 0.8575590010205003
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_01.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 725,
+        "gain": 0.8055745150832807
+      },
+      {
+        "path": "samples/bridge/E3_s3_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 1087,
+        "gain": 0.8527288871146085
+      },
+      {
+        "path": "samples/bridge/C3_s2_02.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 1450,
+        "gain": 1.0710634694451429
+      },
+      {
+        "path": "samples/bridge/E2_s1_soft_04.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 1812,
+        "gain": 1.0025319726482531
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0015",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0015.wav",
+    "mode": "polyphon",
+    "chord": "A major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_03.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.8799102606640231
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_01.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 333,
+        "gain": 1.1216498104729051
+      },
+      {
+        "path": "samples/bridge/B3_s5_01.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 666,
+        "gain": 1.0955936015662167
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 999,
+        "gain": 0.8524231006229254
+      },
+      {
+        "path": "samples/bridge/A2_s2_04.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 1333,
+        "gain": 1.171025020402603
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0016",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0016.wav",
+    "mode": "polyphon",
+    "chord": "A minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.9954336181406134
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_01.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 228,
+        "gain": 1.065145685105433
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_02.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 457,
+        "gain": 0.914578490752822
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_04.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 685,
+        "gain": 1.1699233717248108
+      },
+      {
+        "path": "samples/bridge/A2_s2_04.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 914,
+        "gain": 1.0220792169307298
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0017",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0017.wav",
+    "mode": "polyphon",
+    "chord": "D major",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_04.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 0,
+        "gain": 0.8561358388255651
+      },
+      {
+        "path": "samples/bridge/C#4_s5_01.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 312,
+        "gain": 0.9676457277265216
+      },
+      {
+        "path": "samples/bridge/B3_s5_01.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 624,
+        "gain": 1.0384170212937491
+      },
+      {
+        "path": "samples/bridge/D3_s3_soft_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 936,
+        "gain": 1.1732092886400844
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0018",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0018.wav",
+    "mode": "polyphon",
+    "chord": "D minor",
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_soft_03.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 1.1139053797008749
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_02.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 253,
+        "gain": 0.843657598706294
+      },
+      {
+        "path": "samples/bridge/C#4_s5_01.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 506,
+        "gain": 1.1317714459530945
+      },
+      {
+        "path": "samples/bridge/E4_s6_03.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 759,
+        "gain": 0.8930562967865735
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0019",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0019.wav",
+    "mode": "polyphon",
+    "chord": "G major",
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_soft_01.flac",
+        "midi_source": 41,
+        "midi_target": 43,
+        "offset_samples": 0,
+        "gain": 1.1470955815104045
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_01.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 275,
+        "gain": 1.0412428629354902
+      },
+      {
+        "path": "samples/bridge/D3_s3_03.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 551,
+        "gain": 0.949673617362873
+      },
+      {
+        "path": "samples/bridge/G3_s4_04.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 826,
+        "gain": 0.9703528345494039
+      },
+      {
+        "path": "samples/bridge/B3_s5_01.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 1102,
+        "gain": 1.1469962527009299
+      },
+      {
+        "path": "samples/bridge/G4_s6_03.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 1377,
+        "gain": 0.9815587528305199
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0020",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0020.wav",
+    "mode": "polyphon",
+    "chord": "C major",
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_02.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 0,
+        "gain": 1.0984057120973785
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 172,
+        "gain": 0.84211123194165
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_03.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 343,
+        "gain": 0.8266235427820713
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_04.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 515,
+        "gain": 0.8584692976770794
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 687,
+        "gain": 1.1298656761825365
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0021",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0021.wav",
+    "mode": "polyphon",
+    "chord": "B minor",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_02.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 0,
+        "gain": 1.16838818899498
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_01.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 139,
+        "gain": 0.9138880329351743
+      },
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 278,
+        "gain": 0.8614453580768235
+      },
+      {
+        "path": "samples/bridge/G3_s4_04.flac",
+        "midi_source": 55,
+        "midi_target": 54,
+        "offset_samples": 417,
+        "gain": 0.808459206534576
+      },
+      {
+        "path": "samples/bridge/C3_s2_01.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 556,
+        "gain": 0.822158163665704
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0022",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0022.wav",
+    "mode": "polyphon",
+    "chord": "F major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_02.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 0,
+        "gain": 1.0364575264443885
+      },
+      {
+        "path": "samples/bridge/C#4_s5_01.flac",
+        "midi_source": 61,
+        "midi_target": 60,
+        "offset_samples": 107,
+        "gain": 0.9574521827328113
+      },
+      {
+        "path": "samples/bridge/G3_s4_03.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 214,
+        "gain": 0.9271964387808198
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_04.flac",
+        "midi_source": 52,
+        "midi_target": 53,
+        "offset_samples": 321,
+        "gain": 1.1500019768938434
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_01.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 428,
+        "gain": 1.1404526507288824
+      },
+      {
+        "path": "samples/bridge/F2_s1_soft_01.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 535,
+        "gain": 0.8725993638386097
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0023",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0023.wav",
+    "mode": "polyphon",
+    "chord": "A sus2",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.028493060697109
+      },
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 172,
+        "gain": 0.9665049702812769
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_01.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 343,
+        "gain": 0.9494456553838286
+      },
+      {
+        "path": "samples/bridge/E3_s3_01.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 515,
+        "gain": 1.009501179487055
+      },
+      {
+        "path": "samples/bridge/A2_s2_soft_04.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 687,
+        "gain": 1.133383421515424
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0024",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0024.wav",
+    "mode": "polyphon",
+    "chord": "D sus4",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_02.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 0,
+        "gain": 0.8396452566319502
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_04.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 107,
+        "gain": 1.137429980639101
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_01.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 213,
+        "gain": 1.1918282722346372
+      },
+      {
+        "path": "samples/bridge/D3_s3_soft_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 320,
+        "gain": 1.1208103521094375
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0025",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0025.wav",
+    "mode": "polyphon",
+    "chord": "E major",
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_soft_03.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 1.1115985418312515
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_02.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 315,
+        "gain": 1.014427214379055
+      },
+      {
+        "path": "samples/bridge/E3_s3_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 630,
+        "gain": 1.0056891480761658
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 56,
+        "offset_samples": 945,
+        "gain": 0.9851197462374064
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 1259,
+        "gain": 0.9540357984401414
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 1574,
+        "gain": 0.9065853270003384
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0026",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0026.wav",
+    "mode": "polyphon",
+    "chord": "E minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_04.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 0.966755747437954
+      },
+      {
+        "path": "samples/bridge/C3_s2_04.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 138,
+        "gain": 0.8930279762115495
+      },
+      {
+        "path": "samples/bridge/E3_s3_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 275,
+        "gain": 0.9465569799304989
+      },
+      {
+        "path": "samples/bridge/G3_s4_03.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 413,
+        "gain": 0.9309982257650182
+      },
+      {
+        "path": "samples/bridge/B3_s5_04.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 550,
+        "gain": 1.0742973381823782
+      },
+      {
+        "path": "samples/bridge/E4_s6_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 688,
+        "gain": 0.9187505898285141
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0027",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0027.wav",
+    "mode": "polyphon",
+    "chord": "A major",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_soft_04.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 0.9923641713200314
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 411,
+        "gain": 1.0141739159320013
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_02.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 823,
+        "gain": 1.1394241955094497
+      },
+      {
+        "path": "samples/bridge/C#4_s5_04.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 1234,
+        "gain": 1.121756731178831
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 1646,
+        "gain": 1.0130889104262961
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0028",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0028.wav",
+    "mode": "polyphon",
+    "chord": "A minor",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_soft_02.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 1.0939572649241163
+      },
+      {
+        "path": "samples/bridge/E3_s3_01.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 190,
+        "gain": 1.0779192515273992
+      },
+      {
+        "path": "samples/bridge/B3_s5_04.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 380,
+        "gain": 1.1442876273303577
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_03.flac",
+        "midi_source": 61,
+        "midi_target": 60,
+        "offset_samples": 570,
+        "gain": 1.045751896216768
+      },
+      {
+        "path": "samples/bridge/E4_s6_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 759,
+        "gain": 0.8380382992919739
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0029",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0029.wav",
+    "mode": "polyphon",
+    "chord": "D major",
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_soft_02.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 1.1743759290802505
+      },
+      {
+        "path": "samples/bridge/G3_s4_04.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 118,
+        "gain": 1.183552098363632
+      },
+      {
+        "path": "samples/bridge/C#4_s5_02.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 236,
+        "gain": 1.1203536704340387
+      },
+      {
+        "path": "samples/bridge/G4_s6_02.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 354,
+        "gain": 1.1130496418518188
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0030",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0030.wav",
+    "mode": "polyphon",
+    "chord": "D minor",
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_soft_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 0.9013533415356749
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 369,
+        "gain": 1.0360303581433237
+      },
+      {
+        "path": "samples/bridge/C#4_s5_01.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 737,
+        "gain": 1.0464662800096485
+      },
+      {
+        "path": "samples/bridge/E4_s6_01.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 1106,
+        "gain": 0.8685165216371156
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0031",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0031.wav",
+    "mode": "polyphon",
+    "chord": "G major",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_03.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 0,
+        "gain": 0.986394061192491
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 290,
+        "gain": 1.1055693560026352
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_01.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 580,
+        "gain": 1.1196978866048266
+      },
+      {
+        "path": "samples/bridge/D3_s3_soft_01.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 870,
+        "gain": 1.039837376609045
+      },
+      {
+        "path": "samples/bridge/C3_s2_04.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 1161,
+        "gain": 1.1724944942760407
+      },
+      {
+        "path": "samples/bridge/F2_s1_soft_02.flac",
+        "midi_source": 41,
+        "midi_target": 43,
+        "offset_samples": 1451,
+        "gain": 0.8468414263600442
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0032",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0032.wav",
+    "mode": "polyphon",
+    "chord": "C major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.9674433203161518
+      },
+      {
+        "path": "samples/bridge/C#4_s5_03.flac",
+        "midi_source": 61,
+        "midi_target": 60,
+        "offset_samples": 119,
+        "gain": 1.1097285664567373
+      },
+      {
+        "path": "samples/bridge/G3_s4_02.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 238,
+        "gain": 0.9334551033312952
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 357,
+        "gain": 1.1593466189446142
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_03.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 477,
+        "gain": 0.9082139763640703
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0033",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0033.wav",
+    "mode": "polyphon",
+    "chord": "B minor",
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_soft_01.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 0,
+        "gain": 0.8630446594499999
+      },
+      {
+        "path": "samples/bridge/G3_s4_03.flac",
+        "midi_source": 55,
+        "midi_target": 54,
+        "offset_samples": 217,
+        "gain": 0.8591133490168767
+      },
+      {
+        "path": "samples/bridge/B3_s5_01.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 433,
+        "gain": 0.9751616148795013
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_04.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 650,
+        "gain": 0.953327929110964
+      },
+      {
+        "path": "samples/bridge/G4_s6_01.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 867,
+        "gain": 1.02119722610116
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0034",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0034.wav",
+    "mode": "polyphon",
+    "chord": "F major",
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_03.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 0,
+        "gain": 0.9917478256498161
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_03.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 418,
+        "gain": 0.9505437893923305
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_02.flac",
+        "midi_source": 52,
+        "midi_target": 53,
+        "offset_samples": 837,
+        "gain": 1.0871040944014574
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 1255,
+        "gain": 1.1804778640015363
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_03.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 1674,
+        "gain": 1.140213471676313
+      },
+      {
+        "path": "samples/bridge/E4_s6_01.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 2092,
+        "gain": 1.0548295535964831
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0035",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0035.wav",
+    "mode": "polyphon",
+    "chord": "A sus2",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.0744385460421795
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_01.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 296,
+        "gain": 0.9817271847366986
+      },
+      {
+        "path": "samples/bridge/B3_s5_01.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 591,
+        "gain": 1.1301598044785284
+      },
+      {
+        "path": "samples/bridge/E3_s3_04.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 887,
+        "gain": 0.9834192327194204
+      },
+      {
+        "path": "samples/bridge/A2_s2_03.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 1183,
+        "gain": 0.9769256508271573
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0036",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0036.wav",
+    "mode": "polyphon",
+    "chord": "D sus4",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_02.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 0,
+        "gain": 1.1125176141726063
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_01.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 412,
+        "gain": 1.1988138631350291
+      },
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 824,
+        "gain": 1.1516800097230981
+      },
+      {
+        "path": "samples/bridge/D3_s3_soft_02.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 1237,
+        "gain": 1.1347586318643752
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0037",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0037.wav",
+    "mode": "polyphon",
+    "chord": "E major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.0662738944426147
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_04.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 126,
+        "gain": 1.0600500062235187
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_01.flac",
+        "midi_source": 55,
+        "midi_target": 56,
+        "offset_samples": 251,
+        "gain": 1.15881335955865
+      },
+      {
+        "path": "samples/bridge/E3_s3_01.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 377,
+        "gain": 0.8115998012817878
+      },
+      {
+        "path": "samples/bridge/C3_s2_02.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 503,
+        "gain": 0.8572087500666541
+      },
+      {
+        "path": "samples/bridge/E2_s1_02.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 629,
+        "gain": 1.1107071762768874
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0038",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0038.wav",
+    "mode": "polyphon",
+    "chord": "E minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_02.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 1.062507615730996
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_04.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 409,
+        "gain": 0.8021719336514802
+      },
+      {
+        "path": "samples/bridge/E3_s3_01.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 819,
+        "gain": 0.8206631668057596
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_03.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 1228,
+        "gain": 1.1205927243437661
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_01.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 1638,
+        "gain": 0.8954211282509554
+      },
+      {
+        "path": "samples/bridge/E4_s6_03.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 2047,
+        "gain": 0.8228927760613042
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0039",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0039.wav",
+    "mode": "polyphon",
+    "chord": "A major",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_soft_04.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 1.1088433596417522
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_04.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 371,
+        "gain": 1.0792483135914548
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_02.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 742,
+        "gain": 0.8160605198188267
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_03.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 1112,
+        "gain": 0.8807128442876222
+      },
+      {
+        "path": "samples/bridge/E4_s6_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 1483,
+        "gain": 1.0018123960771945
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0040",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0040.wav",
+    "mode": "polyphon",
+    "chord": "A minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.140452439904774
+      },
+      {
+        "path": "samples/bridge/C#4_s5_03.flac",
+        "midi_source": 61,
+        "midi_target": 60,
+        "offset_samples": 351,
+        "gain": 0.8620851969764364
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_02.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 702,
+        "gain": 0.8772165963475617
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 1053,
+        "gain": 0.9083035005271202
+      },
+      {
+        "path": "samples/bridge/A2_s2_01.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 1404,
+        "gain": 1.1920819139594727
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0041",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0041.wav",
+    "mode": "polyphon",
+    "chord": "D major",
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_soft_01.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 1.046523587971013
+      },
+      {
+        "path": "samples/bridge/B3_s5_01.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 304,
+        "gain": 0.8169402206320668
+      },
+      {
+        "path": "samples/bridge/C#4_s5_02.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 608,
+        "gain": 1.0838313140402482
+      },
+      {
+        "path": "samples/bridge/G4_s6_04.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 912,
+        "gain": 0.8692511385690014
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0042",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0042.wav",
+    "mode": "polyphon",
+    "chord": "D minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_01.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 0,
+        "gain": 1.1920108718216769
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_01.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 153,
+        "gain": 1.1136323793365632
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_04.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 306,
+        "gain": 1.0545633368431107
+      },
+      {
+        "path": "samples/bridge/D3_s3_soft_03.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 459,
+        "gain": 0.8580521018660199
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0043",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0043.wav",
+    "mode": "polyphon",
+    "chord": "G major",
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_01.flac",
+        "midi_source": 41,
+        "midi_target": 43,
+        "offset_samples": 0,
+        "gain": 1.0312068863230168
+      },
+      {
+        "path": "samples/bridge/C3_s2_03.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 422,
+        "gain": 1.0799103778356265
+      },
+      {
+        "path": "samples/bridge/D3_s3_03.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 844,
+        "gain": 1.1762377638782073
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_02.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 1266,
+        "gain": 0.8593755959680233
+      },
+      {
+        "path": "samples/bridge/B3_s5_04.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 1688,
+        "gain": 0.9616137562963064
+      },
+      {
+        "path": "samples/bridge/G4_s6_03.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 2110,
+        "gain": 0.9896674917930472
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0044",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0044.wav",
+    "mode": "polyphon",
+    "chord": "C major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.911230218312503
+      },
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 136,
+        "gain": 0.97116128547254
+      },
+      {
+        "path": "samples/bridge/G3_s4_03.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 271,
+        "gain": 1.0443950188146514
+      },
+      {
+        "path": "samples/bridge/E3_s3_04.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 407,
+        "gain": 0.9647243586342281
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_02.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 542,
+        "gain": 0.9635132437714788
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0045",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0045.wav",
+    "mode": "polyphon",
+    "chord": "B minor",
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_02.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 0,
+        "gain": 0.9268163645268952
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 54,
+        "offset_samples": 296,
+        "gain": 0.9673600176627442
+      },
+      {
+        "path": "samples/bridge/B3_s5_01.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 592,
+        "gain": 0.9896530700360682
+      },
+      {
+        "path": "samples/bridge/C#4_s5_02.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 887,
+        "gain": 1.0289831732488464
+      },
+      {
+        "path": "samples/bridge/G4_s6_01.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 1183,
+        "gain": 1.0263087601727683
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0046",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0046.wav",
+    "mode": "polyphon",
+    "chord": "F major",
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_soft_02.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 0,
+        "gain": 1.0609732226084125
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_01.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 317,
+        "gain": 1.1149728887943815
+      },
+      {
+        "path": "samples/bridge/E3_s3_03.flac",
+        "midi_source": 52,
+        "midi_target": 53,
+        "offset_samples": 634,
+        "gain": 1.0196577534398719
+      },
+      {
+        "path": "samples/bridge/B3_s5_04.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 950,
+        "gain": 1.0504049923764227
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_03.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 1267,
+        "gain": 0.9442629337801017
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_04.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 1584,
+        "gain": 1.0946822753928882
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0047",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0047.wav",
+    "mode": "polyphon",
+    "chord": "A sus2",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_02.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 1.0014531700732396
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_04.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 401,
+        "gain": 1.0081100458962275
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_01.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 802,
+        "gain": 0.9257802766976805
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 1203,
+        "gain": 1.1349529449380273
+      },
+      {
+        "path": "samples/bridge/E4_s6_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 1604,
+        "gain": 0.8463426897341074
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0048",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0048.wav",
+    "mode": "polyphon",
+    "chord": "D sus4",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_04.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 0,
+        "gain": 0.8222271667627512
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_03.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 114,
+        "gain": 0.9122445744534624
+      },
+      {
+        "path": "samples/bridge/G3_s4_02.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 227,
+        "gain": 0.8691977780766376
+      },
+      {
+        "path": "samples/bridge/D3_s3_03.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 341,
+        "gain": 0.9255573479207957
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0049",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0049.wav",
+    "mode": "polyphon",
+    "chord": "E major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.1308693698082746
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 93,
+        "gain": 0.9489046292766192
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_03.flac",
+        "midi_source": 55,
+        "midi_target": 56,
+        "offset_samples": 187,
+        "gain": 0.8614451596242539
+      },
+      {
+        "path": "samples/bridge/E3_s3_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 280,
+        "gain": 0.8478690223459577
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_01.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 374,
+        "gain": 0.945967744431301
+      },
+      {
+        "path": "samples/bridge/E2_s1_soft_01.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 467,
+        "gain": 1.1981857890334549
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0050",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0050.wav",
+    "mode": "polyphon",
+    "chord": "E minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_04.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 1.075066019666437
+      },
+      {
+        "path": "samples/bridge/C3_s2_03.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 361,
+        "gain": 1.082162546193605
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 721,
+        "gain": 1.0563554538344637
+      },
+      {
+        "path": "samples/bridge/G3_s4_04.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 1082,
+        "gain": 0.8042910579902706
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 1442,
+        "gain": 1.0100353211869044
+      },
+      {
+        "path": "samples/bridge/E4_s6_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 1803,
+        "gain": 0.8655005217033184
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0051",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0051.wav",
+    "mode": "polyphon",
+    "chord": "A major",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_02.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 1.1956532010734422
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_04.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 383,
+        "gain": 1.1356278923526855
+      },
+      {
+        "path": "samples/bridge/G3_s4_01.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 766,
+        "gain": 1.196128665730509
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_02.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 1150,
+        "gain": 0.9792982453017405
+      },
+      {
+        "path": "samples/bridge/E4_s6_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 1533,
+        "gain": 0.957029086336768
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0052",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0052.wav",
+    "mode": "polyphon",
+    "chord": "A minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.9735116109290372
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_04.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 355,
+        "gain": 0.8602691895252961
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_04.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 709,
+        "gain": 0.8723706608923473
+      },
+      {
+        "path": "samples/bridge/E3_s3_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 1064,
+        "gain": 0.8178596355897116
+      },
+      {
+        "path": "samples/bridge/A2_s2_soft_04.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 1419,
+        "gain": 0.8931409139774825
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0053",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0053.wav",
+    "mode": "polyphon",
+    "chord": "D major",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_02.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 0,
+        "gain": 1.0345780692059183
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_02.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 261,
+        "gain": 0.8336461338227529
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_04.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 522,
+        "gain": 0.8974669816222854
+      },
+      {
+        "path": "samples/bridge/D3_s3_soft_03.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 783,
+        "gain": 1.0550354801913837
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0054",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0054.wav",
+    "mode": "polyphon",
+    "chord": "D minor",
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 1.1051612076158115
+      },
+      {
+        "path": "samples/bridge/G3_s4_03.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 317,
+        "gain": 0.8232433926885789
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_02.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 634,
+        "gain": 1.0158109741046715
+      },
+      {
+        "path": "samples/bridge/E4_s6_03.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 952,
+        "gain": 0.9353825933189304
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0055",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0055.wav",
+    "mode": "polyphon",
+    "chord": "G major",
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_soft_02.flac",
+        "midi_source": 41,
+        "midi_target": 43,
+        "offset_samples": 0,
+        "gain": 1.1074510357837517
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_02.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 258,
+        "gain": 1.0019165931613991
+      },
+      {
+        "path": "samples/bridge/D3_s3_soft_03.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 517,
+        "gain": 1.16382089754854
+      },
+      {
+        "path": "samples/bridge/G3_s4_03.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 775,
+        "gain": 1.1401097195334886
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_01.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 1034,
+        "gain": 0.9362363182366097
+      },
+      {
+        "path": "samples/bridge/G4_s6_03.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 1292,
+        "gain": 1.012564416401831
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0056",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0056.wav",
+    "mode": "polyphon",
+    "chord": "C major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.1669350690206703
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_03.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 125,
+        "gain": 1.0523328961458969
+      },
+      {
+        "path": "samples/bridge/G3_s4_04.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 250,
+        "gain": 0.935542254243842
+      },
+      {
+        "path": "samples/bridge/E3_s3_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 376,
+        "gain": 0.8766412038650799
+      },
+      {
+        "path": "samples/bridge/C3_s2_03.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 501,
+        "gain": 1.1709841834016106
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0057",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0057.wav",
+    "mode": "polyphon",
+    "chord": "B minor",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_02.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 0,
+        "gain": 1.0393908766230946
+      },
+      {
+        "path": "samples/bridge/C#4_s5_03.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 246,
+        "gain": 0.8029257825172063
+      },
+      {
+        "path": "samples/bridge/B3_s5_04.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 493,
+        "gain": 1.081213386279557
+      },
+      {
+        "path": "samples/bridge/G3_s4_03.flac",
+        "midi_source": 55,
+        "midi_target": 54,
+        "offset_samples": 739,
+        "gain": 1.053507909227705
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_02.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 985,
+        "gain": 1.0481430838632175
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0058",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0058.wav",
+    "mode": "polyphon",
+    "chord": "F major",
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_soft_04.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 0,
+        "gain": 1.1613311487856213
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_03.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 257,
+        "gain": 1.0882783786873407
+      },
+      {
+        "path": "samples/bridge/E3_s3_03.flac",
+        "midi_source": 52,
+        "midi_target": 53,
+        "offset_samples": 513,
+        "gain": 1.1128020682952708
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 770,
+        "gain": 1.1467205753047707
+      },
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 1027,
+        "gain": 1.0929654011975152
+      },
+      {
+        "path": "samples/bridge/E4_s6_01.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 1283,
+        "gain": 0.9760354798109474
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0059",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0059.wav",
+    "mode": "polyphon",
+    "chord": "A sus2",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_soft_01.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 1.1879260466822277
+      },
+      {
+        "path": "samples/bridge/E3_s3_01.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 319,
+        "gain": 0.9152912981951621
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 638,
+        "gain": 1.0935013989751665
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_04.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 957,
+        "gain": 0.9385971445252195
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 1276,
+        "gain": 0.8495479099456884
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0060",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0060.wav",
+    "mode": "polyphon",
+    "chord": "D sus4",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_01.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 0,
+        "gain": 0.9958798967267624
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_04.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 362,
+        "gain": 0.9859893824774613
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 725,
+        "gain": 1.191166791629536
+      },
+      {
+        "path": "samples/bridge/D3_s3_02.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 1087,
+        "gain": 1.117472860223989
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0061",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0061.wav",
+    "mode": "polyphon",
+    "chord": "E major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.1208239147942898
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_01.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 118,
+        "gain": 1.1698806668879556
+      },
+      {
+        "path": "samples/bridge/G3_s4_04.flac",
+        "midi_source": 55,
+        "midi_target": 56,
+        "offset_samples": 236,
+        "gain": 0.8147882908804698
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 354,
+        "gain": 0.9490809365226937
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_04.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 472,
+        "gain": 0.8437129164458232
+      },
+      {
+        "path": "samples/bridge/E2_s1_01.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 591,
+        "gain": 1.0701222514669937
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0062",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0062.wav",
+    "mode": "polyphon",
+    "chord": "E minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_soft_02.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 1.146182619222265
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_02.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 361,
+        "gain": 1.1203486368426527
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 722,
+        "gain": 0.8195854839293117
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 1084,
+        "gain": 1.0487591093500983
+      },
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 1445,
+        "gain": 1.1432501218499294
+      },
+      {
+        "path": "samples/bridge/E4_s6_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 1806,
+        "gain": 1.0058517368465398
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0063",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0063.wav",
+    "mode": "polyphon",
+    "chord": "A major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.9605422230213552
+      },
+      {
+        "path": "samples/bridge/C#4_s5_01.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 327,
+        "gain": 1.1582539525534787
+      },
+      {
+        "path": "samples/bridge/G3_s4_02.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 654,
+        "gain": 0.8950633453442389
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 981,
+        "gain": 1.141112451852765
+      },
+      {
+        "path": "samples/bridge/A2_s2_soft_01.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 1309,
+        "gain": 1.1413378684576236
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0064",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0064.wav",
+    "mode": "polyphon",
+    "chord": "A minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.9587760270991337
+      },
+      {
+        "path": "samples/bridge/C#4_s5_02.flac",
+        "midi_source": 61,
+        "midi_target": 60,
+        "offset_samples": 194,
+        "gain": 0.9099300203020269
+      },
+      {
+        "path": "samples/bridge/G3_s4_01.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 387,
+        "gain": 0.8750374727757966
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_04.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 581,
+        "gain": 0.8339246364943053
+      },
+      {
+        "path": "samples/bridge/A2_s2_soft_02.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 775,
+        "gain": 1.087055659056627
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0065",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0065.wav",
+    "mode": "polyphon",
+    "chord": "D major",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_03.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 0,
+        "gain": 0.918544822804466
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_04.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 373,
+        "gain": 0.9631767804525129
+      },
+      {
+        "path": "samples/bridge/G3_s4_01.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 746,
+        "gain": 1.0299487718492135
+      },
+      {
+        "path": "samples/bridge/D3_s3_02.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 1119,
+        "gain": 1.1990320149051668
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0066",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0066.wav",
+    "mode": "polyphon",
+    "chord": "D minor",
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_soft_02.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 0.9569476371687176
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_04.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 298,
+        "gain": 0.9987666384521398
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_04.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 596,
+        "gain": 0.8537467653252246
+      },
+      {
+        "path": "samples/bridge/E4_s6_01.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 895,
+        "gain": 0.8268666675391068
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0067",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0067.wav",
+    "mode": "polyphon",
+    "chord": "G major",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_03.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 0,
+        "gain": 0.9813119666000654
+      },
+      {
+        "path": "samples/bridge/B3_s5_01.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 159,
+        "gain": 1.0538161059807187
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 319,
+        "gain": 0.9681527086021109
+      },
+      {
+        "path": "samples/bridge/D3_s3_03.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 478,
+        "gain": 1.1836837091378303
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_04.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 638,
+        "gain": 1.0163426547779806
+      },
+      {
+        "path": "samples/bridge/F2_s1_soft_01.flac",
+        "midi_source": 41,
+        "midi_target": 43,
+        "offset_samples": 797,
+        "gain": 0.9138163500447302
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0068",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0068.wav",
+    "mode": "polyphon",
+    "chord": "C major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.9301370922066708
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_03.flac",
+        "midi_source": 61,
+        "midi_target": 60,
+        "offset_samples": 171,
+        "gain": 1.011816822114029
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 342,
+        "gain": 1.0969271797671907
+      },
+      {
+        "path": "samples/bridge/E3_s3_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 513,
+        "gain": 1.061375683603798
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_01.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 685,
+        "gain": 0.9197533166059302
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0069",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0069.wav",
+    "mode": "polyphon",
+    "chord": "B minor",
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_02.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 0,
+        "gain": 0.862176625633369
+      },
+      {
+        "path": "samples/bridge/G3_s4_03.flac",
+        "midi_source": 55,
+        "midi_target": 54,
+        "offset_samples": 202,
+        "gain": 0.9132987733000456
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 404,
+        "gain": 1.0245957577657538
+      },
+      {
+        "path": "samples/bridge/C#4_s5_03.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 606,
+        "gain": 1.1135296437502853
+      },
+      {
+        "path": "samples/bridge/G4_s6_04.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 808,
+        "gain": 0.9753545034336771
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0070",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0070.wav",
+    "mode": "polyphon",
+    "chord": "F major",
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_04.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 0,
+        "gain": 1.0698389907916095
+      },
+      {
+        "path": "samples/bridge/C3_s2_03.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 439,
+        "gain": 1.1610215876876928
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_03.flac",
+        "midi_source": 52,
+        "midi_target": 53,
+        "offset_samples": 878,
+        "gain": 1.1150359344917358
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_04.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 1317,
+        "gain": 1.0248682934950288
+      },
+      {
+        "path": "samples/bridge/B3_s5_03.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 1757,
+        "gain": 0.840757662925818
+      },
+      {
+        "path": "samples/bridge/E4_s6_04.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 2196,
+        "gain": 1.1821397712751245
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0071",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0071.wav",
+    "mode": "polyphon",
+    "chord": "A sus2",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_soft_04.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 0.8143371005672653
+      },
+      {
+        "path": "samples/bridge/E3_s3_04.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 269,
+        "gain": 1.1839098089316882
+      },
+      {
+        "path": "samples/bridge/G3_s4_04.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 538,
+        "gain": 0.8164316373219388
+      },
+      {
+        "path": "samples/bridge/B3_s5_01.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 807,
+        "gain": 0.8984266446019754
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 1076,
+        "gain": 0.9820471369647049
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0072",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0072.wav",
+    "mode": "polyphon",
+    "chord": "D sus4",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_04.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 0,
+        "gain": 0.8203841930299545
+      },
+      {
+        "path": "samples/bridge/C#4_s5_03.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 270,
+        "gain": 0.8446401472996907
+      },
+      {
+        "path": "samples/bridge/G3_s4_03.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 541,
+        "gain": 0.8242113803306145
+      },
+      {
+        "path": "samples/bridge/D3_s3_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 811,
+        "gain": 1.0792758902439654
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0073",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0073.wav",
+    "mode": "polyphon",
+    "chord": "E major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.957650310871239
+      },
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 195,
+        "gain": 0.8006642830699202
+      },
+      {
+        "path": "samples/bridge/G3_s4_04.flac",
+        "midi_source": 55,
+        "midi_target": 56,
+        "offset_samples": 390,
+        "gain": 0.8448281483994791
+      },
+      {
+        "path": "samples/bridge/E3_s3_04.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 584,
+        "gain": 0.8004932250047633
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_03.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 779,
+        "gain": 1.0032669423251501
+      },
+      {
+        "path": "samples/bridge/E2_s1_03.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 974,
+        "gain": 0.9332376644042552
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0074",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0074.wav",
+    "mode": "polyphon",
+    "chord": "E minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.1364814824859826
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 240,
+        "gain": 0.9041394173661
+      },
+      {
+        "path": "samples/bridge/G3_s4_02.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 481,
+        "gain": 0.8969931412113331
+      },
+      {
+        "path": "samples/bridge/E3_s3_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 721,
+        "gain": 0.991945360220426
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_03.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 961,
+        "gain": 0.8913011501853683
+      },
+      {
+        "path": "samples/bridge/E2_s1_soft_02.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 1202,
+        "gain": 0.9322942968219466
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0075",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0075.wav",
+    "mode": "polyphon",
+    "chord": "A major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.9843078420958264
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_03.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 105,
+        "gain": 0.8601816046229896
+      },
+      {
+        "path": "samples/bridge/G3_s4_04.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 211,
+        "gain": 0.8189496080021927
+      },
+      {
+        "path": "samples/bridge/E3_s3_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 316,
+        "gain": 1.1675292774122732
+      },
+      {
+        "path": "samples/bridge/A2_s2_02.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 421,
+        "gain": 0.8037039127284494
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0076",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0076.wav",
+    "mode": "polyphon",
+    "chord": "A minor",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_02.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 0.8442517870248814
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 99,
+        "gain": 0.8966555634956344
+      },
+      {
+        "path": "samples/bridge/G3_s4_02.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 198,
+        "gain": 1.0276848201722708
+      },
+      {
+        "path": "samples/bridge/B3_s5_04.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 298,
+        "gain": 1.1397741332359117
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 397,
+        "gain": 0.8018965571647496
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0077",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0077.wav",
+    "mode": "polyphon",
+    "chord": "D major",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_04.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 0,
+        "gain": 0.8650973944419831
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_04.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 307,
+        "gain": 1.1421966167162343
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_01.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 613,
+        "gain": 0.9017053935016629
+      },
+      {
+        "path": "samples/bridge/D3_s3_02.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 920,
+        "gain": 0.9817829721194631
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0078",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0078.wav",
+    "mode": "polyphon",
+    "chord": "D minor",
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_soft_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 0.9446144314556797
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 301,
+        "gain": 1.125263738328045
+      },
+      {
+        "path": "samples/bridge/C#4_s5_02.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 602,
+        "gain": 1.1196854088965964
+      },
+      {
+        "path": "samples/bridge/E4_s6_03.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 903,
+        "gain": 1.0402935675450569
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0079",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0079.wav",
+    "mode": "polyphon",
+    "chord": "G major",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_01.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 0,
+        "gain": 0.9270542537454247
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 234,
+        "gain": 0.8119339080398791
+      },
+      {
+        "path": "samples/bridge/G3_s4_01.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 469,
+        "gain": 0.9385914621628724
+      },
+      {
+        "path": "samples/bridge/D3_s3_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 703,
+        "gain": 0.8661951030327101
+      },
+      {
+        "path": "samples/bridge/C3_s2_01.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 937,
+        "gain": 1.0900733283403474
+      },
+      {
+        "path": "samples/bridge/F2_s1_soft_02.flac",
+        "midi_source": 41,
+        "midi_target": 43,
+        "offset_samples": 1171,
+        "gain": 1.095432154582953
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0080",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0080.wav",
+    "mode": "polyphon",
+    "chord": "C major",
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_01.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 0,
+        "gain": 1.037532219211379
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_04.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 200,
+        "gain": 0.8504105366986506
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_03.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 400,
+        "gain": 1.0772381707718806
+      },
+      {
+        "path": "samples/bridge/B3_s5_03.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 600,
+        "gain": 0.8691775745768313
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_03.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 800,
+        "gain": 1.1967097903714843
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0081",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0081.wav",
+    "mode": "polyphon",
+    "chord": "B minor",
+    "notes": [
+      {
+        "path": "samples/bridge/C3_s2_soft_04.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 0,
+        "gain": 1.1972338327722025
+      },
+      {
+        "path": "samples/bridge/G3_s4_01.flac",
+        "midi_source": 55,
+        "midi_target": 54,
+        "offset_samples": 90,
+        "gain": 1.0338555336536661
+      },
+      {
+        "path": "samples/bridge/B3_s5_04.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 179,
+        "gain": 1.1589208799016375
+      },
+      {
+        "path": "samples/bridge/C#4_s5_02.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 269,
+        "gain": 1.152152120051077
+      },
+      {
+        "path": "samples/bridge/G4_s6_02.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 358,
+        "gain": 1.0487168119443027
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0082",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0082.wav",
+    "mode": "polyphon",
+    "chord": "F major",
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_soft_02.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 0,
+        "gain": 1.0378270435563457
+      },
+      {
+        "path": "samples/bridge/C3_s2_01.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 185,
+        "gain": 0.9179020772811052
+      },
+      {
+        "path": "samples/bridge/E3_s3_03.flac",
+        "midi_source": 52,
+        "midi_target": 53,
+        "offset_samples": 369,
+        "gain": 1.1344980707370405
+      },
+      {
+        "path": "samples/bridge/G3_s4_03.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 554,
+        "gain": 0.8072642175657456
+      },
+      {
+        "path": "samples/bridge/B3_s5_01.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 738,
+        "gain": 0.8925122158747409
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_01.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 923,
+        "gain": 1.1495553991615206
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0083",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0083.wav",
+    "mode": "polyphon",
+    "chord": "A sus2",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_03.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 1.0214163360358446
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_01.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 304,
+        "gain": 1.0710483054399176
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_03.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 607,
+        "gain": 1.0903078538861735
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 911,
+        "gain": 1.1033688948739016
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 1215,
+        "gain": 1.193366830397175
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0084",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0084.wav",
+    "mode": "polyphon",
+    "chord": "D sus4",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_02.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 0,
+        "gain": 0.8049879511764854
+      },
+      {
+        "path": "samples/bridge/C#4_s5_01.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 270,
+        "gain": 1.0080920268183975
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_01.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 539,
+        "gain": 0.963184572144226
+      },
+      {
+        "path": "samples/bridge/D3_s3_soft_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 809,
+        "gain": 1.155862568670159
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0085",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0085.wav",
+    "mode": "polyphon",
+    "chord": "E major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.8597496625472604
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 228,
+        "gain": 1.184619851816413
+      },
+      {
+        "path": "samples/bridge/G3_s4_03.flac",
+        "midi_source": 55,
+        "midi_target": 56,
+        "offset_samples": 455,
+        "gain": 0.8798167971597962
+      },
+      {
+        "path": "samples/bridge/E3_s3_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 683,
+        "gain": 1.1435931442230856
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_04.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 910,
+        "gain": 0.8848589630093205
+      },
+      {
+        "path": "samples/bridge/E2_s1_soft_04.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 1138,
+        "gain": 0.9879203552699312
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0086",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0086.wav",
+    "mode": "polyphon",
+    "chord": "E minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_soft_02.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 0.9516210780149221
+      },
+      {
+        "path": "samples/bridge/C3_s2_04.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 398,
+        "gain": 1.096686564207894
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_01.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 796,
+        "gain": 1.0924543906611182
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_01.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 1194,
+        "gain": 1.0279735274566106
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 1592,
+        "gain": 0.8418460387219101
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_03.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 1990,
+        "gain": 1.1462290157284112
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0087",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0087.wav",
+    "mode": "polyphon",
+    "chord": "A major",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_soft_01.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 0.8817589468325717
+      },
+      {
+        "path": "samples/bridge/E3_s3_01.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 370,
+        "gain": 1.0974401460430607
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_04.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 740,
+        "gain": 1.1916898534829117
+      },
+      {
+        "path": "samples/bridge/C#4_s5_01.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 1109,
+        "gain": 0.9508578721422722
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_03.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 1479,
+        "gain": 1.1550284353952174
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0088",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0088.wav",
+    "mode": "polyphon",
+    "chord": "A minor",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_soft_02.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 1.0434964515592986
+      },
+      {
+        "path": "samples/bridge/E3_s3_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 227,
+        "gain": 1.0323957494992202
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_03.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 455,
+        "gain": 1.0407099023470834
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_03.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 682,
+        "gain": 1.174152547826598
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 910,
+        "gain": 0.8786968723002526
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0089",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0089.wav",
+    "mode": "polyphon",
+    "chord": "D major",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_02.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 0,
+        "gain": 0.852443477210488
+      },
+      {
+        "path": "samples/bridge/C#4_s5_04.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 221,
+        "gain": 0.865148600221822
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_01.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 443,
+        "gain": 0.935791101683561
+      },
+      {
+        "path": "samples/bridge/D3_s3_soft_02.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 664,
+        "gain": 1.181959356742323
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0090",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0090.wav",
+    "mode": "polyphon",
+    "chord": "D minor",
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_02.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 1.1014018252001032
+      },
+      {
+        "path": "samples/bridge/G3_s4_02.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 123,
+        "gain": 0.9112453427485951
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_04.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 246,
+        "gain": 0.8808352406581912
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_04.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 369,
+        "gain": 1.008804920546605
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0091",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0091.wav",
+    "mode": "polyphon",
+    "chord": "G major",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_02.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 0,
+        "gain": 0.8180692467957706
+      },
+      {
+        "path": "samples/bridge/B3_s5_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 253,
+        "gain": 0.9925965361305122
+      },
+      {
+        "path": "samples/bridge/G3_s4_01.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 507,
+        "gain": 1.0610076803010653
+      },
+      {
+        "path": "samples/bridge/D3_s3_soft_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 760,
+        "gain": 0.9982026226514473
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_04.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 1014,
+        "gain": 0.9009745162198349
+      },
+      {
+        "path": "samples/bridge/A2_s2_02.flac",
+        "midi_source": 45,
+        "midi_target": 43,
+        "offset_samples": 1267,
+        "gain": 0.9179095798298171
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0092",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0092.wav",
+    "mode": "polyphon",
+    "chord": "C major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_03.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.1606567414265754
+      },
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 398,
+        "gain": 1.192946673241813
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 795,
+        "gain": 1.1811996531071927
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_01.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 1193,
+        "gain": 0.8551174143711221
+      },
+      {
+        "path": "samples/bridge/C3_s2_01.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 1590,
+        "gain": 0.9217866105904131
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0093",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0093.wav",
+    "mode": "polyphon",
+    "chord": "B minor",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_03.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 0,
+        "gain": 1.138318783120857
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_02.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 122,
+        "gain": 1.016945760920882
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_01.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 245,
+        "gain": 0.8661245293469165
+      },
+      {
+        "path": "samples/bridge/G3_s4_01.flac",
+        "midi_source": 55,
+        "midi_target": 54,
+        "offset_samples": 367,
+        "gain": 0.8641248099929033
+      },
+      {
+        "path": "samples/bridge/C3_s2_03.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 490,
+        "gain": 1.1407732631179195
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0094",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0094.wav",
+    "mode": "polyphon",
+    "chord": "F major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_01.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 0,
+        "gain": 0.9184131451640103
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_02.flac",
+        "midi_source": 61,
+        "midi_target": 60,
+        "offset_samples": 348,
+        "gain": 0.9619419857706135
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_02.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 695,
+        "gain": 1.104005988697614
+      },
+      {
+        "path": "samples/bridge/E3_s3_01.flac",
+        "midi_source": 52,
+        "midi_target": 53,
+        "offset_samples": 1043,
+        "gain": 0.8827254110056127
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_03.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 1390,
+        "gain": 1.1766155426952396
+      },
+      {
+        "path": "samples/bridge/F2_s1_04.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 1738,
+        "gain": 1.158448832969452
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0095",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0095.wav",
+    "mode": "polyphon",
+    "chord": "A sus2",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.1385914144271827
+      },
+      {
+        "path": "samples/bridge/B3_s5_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 124,
+        "gain": 0.871796828938435
+      },
+      {
+        "path": "samples/bridge/G3_s4_03.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 247,
+        "gain": 0.9799437199776505
+      },
+      {
+        "path": "samples/bridge/E3_s3_04.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 371,
+        "gain": 0.8981035892092839
+      },
+      {
+        "path": "samples/bridge/A2_s2_soft_04.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 494,
+        "gain": 1.1405338597608816
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0096",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0096.wav",
+    "mode": "polyphon",
+    "chord": "D sus4",
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_soft_02.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 1.0123401577151259
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_02.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 397,
+        "gain": 0.8993625615462606
+      },
+      {
+        "path": "samples/bridge/C#4_s5_03.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 794,
+        "gain": 0.8645016251407697
+      },
+      {
+        "path": "samples/bridge/G4_s6_01.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 1190,
+        "gain": 1.1760076043230059
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0097",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0097.wav",
+    "mode": "polyphon",
+    "chord": "E major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.0070646085150916
+      },
+      {
+        "path": "samples/bridge/B3_s5_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 362,
+        "gain": 1.0118982664729992
+      },
+      {
+        "path": "samples/bridge/G3_s4_04.flac",
+        "midi_source": 55,
+        "midi_target": 56,
+        "offset_samples": 725,
+        "gain": 1.0146272054308356
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 1087,
+        "gain": 0.8527019331568271
+      },
+      {
+        "path": "samples/bridge/C3_s2_04.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 1450,
+        "gain": 0.8502655411474145
+      },
+      {
+        "path": "samples/bridge/E2_s1_02.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 1812,
+        "gain": 0.9928123038345402
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0098",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0098.wav",
+    "mode": "polyphon",
+    "chord": "E minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_02.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 1.0217666208159735
+      },
+      {
+        "path": "samples/bridge/C3_s2_02.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 424,
+        "gain": 0.8830869013406157
+      },
+      {
+        "path": "samples/bridge/E3_s3_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 849,
+        "gain": 0.8120218315044716
+      },
+      {
+        "path": "samples/bridge/G3_s4_03.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 1273,
+        "gain": 0.8475813242960846
+      },
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 1698,
+        "gain": 0.9286131965929327
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 2122,
+        "gain": 1.0432516847658366
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0099",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0099.wav",
+    "mode": "polyphon",
+    "chord": "A major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.0127544365384273
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_02.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 229,
+        "gain": 1.1954415594078305
+      },
+      {
+        "path": "samples/bridge/B3_s5_03.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 459,
+        "gain": 1.1273231474815453
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 688,
+        "gain": 0.987503718805581
+      },
+      {
+        "path": "samples/bridge/A2_s2_soft_02.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 918,
+        "gain": 0.8611508488505344
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0100",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0100.wav",
+    "mode": "polyphon",
+    "chord": "A minor",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_soft_04.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 0.8200426758787736
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_04.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 209,
+        "gain": 1.1177828121983537
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_02.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 417,
+        "gain": 1.0490834979952832
+      },
+      {
+        "path": "samples/bridge/B3_s5_01.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 626,
+        "gain": 1.117454153544951
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_03.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 835,
+        "gain": 0.8847818444322171
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0101",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0101.wav",
+    "mode": "polyphon",
+    "chord": "D major",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_04.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 0,
+        "gain": 1.0556054597056659
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_03.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 243,
+        "gain": 1.1973473993644712
+      },
+      {
+        "path": "samples/bridge/B3_s5_01.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 485,
+        "gain": 0.912358554385662
+      },
+      {
+        "path": "samples/bridge/D3_s3_soft_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 728,
+        "gain": 0.9833048166146056
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0102",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0102.wav",
+    "mode": "polyphon",
+    "chord": "D minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_04.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 0,
+        "gain": 1.052913125212084
+      },
+      {
+        "path": "samples/bridge/C#4_s5_02.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 134,
+        "gain": 0.9571709566280933
+      },
+      {
+        "path": "samples/bridge/B3_s5_03.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 267,
+        "gain": 0.927662597843228
+      },
+      {
+        "path": "samples/bridge/D3_s3_soft_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 401,
+        "gain": 1.0904720513535604
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0103",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0103.wav",
+    "mode": "polyphon",
+    "chord": "G major",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_soft_04.flac",
+        "midi_source": 45,
+        "midi_target": 43,
+        "offset_samples": 0,
+        "gain": 1.0398781426863961
+      },
+      {
+        "path": "samples/bridge/C3_s2_01.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 321,
+        "gain": 1.1800244378497748
+      },
+      {
+        "path": "samples/bridge/D3_s3_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 642,
+        "gain": 0.9370854571019823
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_01.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 963,
+        "gain": 1.0712376243519313
+      },
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 1284,
+        "gain": 1.1384030245231636
+      },
+      {
+        "path": "samples/bridge/G4_s6_03.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 1605,
+        "gain": 0.9798530753690722
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0104",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0104.wav",
+    "mode": "polyphon",
+    "chord": "C major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.1967230865990512
+      },
+      {
+        "path": "samples/bridge/C#4_s5_04.flac",
+        "midi_source": 61,
+        "midi_target": 60,
+        "offset_samples": 403,
+        "gain": 1.0125655246388976
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_03.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 806,
+        "gain": 0.9209921124551712
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 1209,
+        "gain": 1.179014239866397
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_02.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 1612,
+        "gain": 1.0954042850746515
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0105",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0105.wav",
+    "mode": "polyphon",
+    "chord": "B minor",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_04.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 0,
+        "gain": 1.0879130140086184
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_01.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 230,
+        "gain": 1.0035736607005417
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 461,
+        "gain": 0.9677203951711241
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 54,
+        "offset_samples": 691,
+        "gain": 1.05882871925733
+      },
+      {
+        "path": "samples/bridge/C3_s2_04.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 922,
+        "gain": 0.9632626672924052
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0106",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0106.wav",
+    "mode": "polyphon",
+    "chord": "F major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_03.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 0,
+        "gain": 0.8366894716236027
+      },
+      {
+        "path": "samples/bridge/B3_s5_03.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 243,
+        "gain": 1.0669959692587032
+      },
+      {
+        "path": "samples/bridge/B3_s5_03.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 487,
+        "gain": 1.0651638856840382
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_02.flac",
+        "midi_source": 52,
+        "midi_target": 53,
+        "offset_samples": 730,
+        "gain": 0.8079065781370767
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_04.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 974,
+        "gain": 0.8791239389036788
+      },
+      {
+        "path": "samples/bridge/F2_s1_03.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 1217,
+        "gain": 1.111260569017605
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0107",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0107.wav",
+    "mode": "polyphon",
+    "chord": "A sus2",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_soft_03.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 1.0671396635391945
+      },
+      {
+        "path": "samples/bridge/E3_s3_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 175,
+        "gain": 0.9100610102406853
+      },
+      {
+        "path": "samples/bridge/B3_s5_03.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 350,
+        "gain": 0.8554617984933679
+      },
+      {
+        "path": "samples/bridge/B3_s5_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 526,
+        "gain": 1.0698946189397112
+      },
+      {
+        "path": "samples/bridge/E4_s6_03.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 701,
+        "gain": 1.164130764074101
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0108",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0108.wav",
+    "mode": "polyphon",
+    "chord": "D sus4",
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_02.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 1.0805564404973729
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_01.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 279,
+        "gain": 1.0440241931548695
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_04.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 559,
+        "gain": 0.9020427724109523
+      },
+      {
+        "path": "samples/bridge/G4_s6_02.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 838,
+        "gain": 0.9281964646712064
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0109",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0109.wav",
+    "mode": "polyphon",
+    "chord": "E major",
+    "notes": [
+      {
+        "path": "samples/bridge/E2_s1_soft_01.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 0,
+        "gain": 1.0741710883044058
+      },
+      {
+        "path": "samples/bridge/C3_s2_04.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 433,
+        "gain": 0.8092910329387034
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_01.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 865,
+        "gain": 1.1500430453290047
+      },
+      {
+        "path": "samples/bridge/G3_s4_04.flac",
+        "midi_source": 55,
+        "midi_target": 56,
+        "offset_samples": 1298,
+        "gain": 1.0440909777732983
+      },
+      {
+        "path": "samples/bridge/B3_s5_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 1730,
+        "gain": 1.1743749997742903
+      },
+      {
+        "path": "samples/bridge/E4_s6_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 2163,
+        "gain": 1.1415937504588916
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0110",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0110.wav",
+    "mode": "polyphon",
+    "chord": "E minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_03.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.9959297024369851
+      },
+      {
+        "path": "samples/bridge/B3_s5_04.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 280,
+        "gain": 0.9336445067835022
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_02.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 561,
+        "gain": 0.8976820003063554
+      },
+      {
+        "path": "samples/bridge/E3_s3_04.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 841,
+        "gain": 1.1695497997994024
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_04.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 1121,
+        "gain": 1.1373291543047916
+      },
+      {
+        "path": "samples/bridge/E2_s1_soft_04.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 1402,
+        "gain": 1.0979966103118755
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0111",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0111.wav",
+    "mode": "polyphon",
+    "chord": "A major",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_02.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 0,
+        "gain": 0.9922430523769226
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 358,
+        "gain": 0.9825808778057087
+      },
+      {
+        "path": "samples/bridge/G3_s4_04.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 716,
+        "gain": 1.057927677743716
+      },
+      {
+        "path": "samples/bridge/C#4_s5_02.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 1074,
+        "gain": 0.9157280544409339
+      },
+      {
+        "path": "samples/bridge/E4_s6_03.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 1432,
+        "gain": 1.0343845496384219
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0112",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0112.wav",
+    "mode": "polyphon",
+    "chord": "A minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_03.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.1264224067011324
+      },
+      {
+        "path": "samples/bridge/B3_s5_04.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 233,
+        "gain": 1.1442279677177503
+      },
+      {
+        "path": "samples/bridge/G3_s4_02.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 466,
+        "gain": 0.80300281312
+      },
+      {
+        "path": "samples/bridge/E3_s3_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 699,
+        "gain": 0.9344519874117495
+      },
+      {
+        "path": "samples/bridge/A2_s2_04.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 931,
+        "gain": 1.1356695464937299
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0113",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0113.wav",
+    "mode": "polyphon",
+    "chord": "D major",
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_soft_02.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 0.8462816669237718
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_01.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 137,
+        "gain": 0.9560250360626117
+      },
+      {
+        "path": "samples/bridge/C#4_s5_04.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 274,
+        "gain": 0.877036329292364
+      },
+      {
+        "path": "samples/bridge/G4_s6_04.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 411,
+        "gain": 0.8615854330310506
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0114",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0114.wav",
+    "mode": "polyphon",
+    "chord": "D minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_04.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 0,
+        "gain": 1.1731603129653012
+      },
+      {
+        "path": "samples/bridge/C#4_s5_03.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 307,
+        "gain": 0.8278562546365579
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 614,
+        "gain": 0.8551990069391622
+      },
+      {
+        "path": "samples/bridge/D3_s3_soft_01.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 920,
+        "gain": 0.9082528609083442
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0115",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0115.wav",
+    "mode": "polyphon",
+    "chord": "G major",
+    "notes": [
+      {
+        "path": "samples/bridge/A2_s2_04.flac",
+        "midi_source": 45,
+        "midi_target": 43,
+        "offset_samples": 0,
+        "gain": 0.844737920952271
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_02.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 400,
+        "gain": 1.1330117139696028
+      },
+      {
+        "path": "samples/bridge/D3_s3_soft_01.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 801,
+        "gain": 0.9693981578718616
+      },
+      {
+        "path": "samples/bridge/G3_s4_02.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 1201,
+        "gain": 1.020873971423732
+      },
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 1601,
+        "gain": 1.07446516624606
+      },
+      {
+        "path": "samples/bridge/G4_s6_03.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 2002,
+        "gain": 1.061074693947702
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0116",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0116.wav",
+    "mode": "polyphon",
+    "chord": "C major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_04.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.0065837610542563
+      },
+      {
+        "path": "samples/bridge/B3_s5_02.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 441,
+        "gain": 1.0911373195874874
+      },
+      {
+        "path": "samples/bridge/G3_s4_01.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 882,
+        "gain": 1.1906656312866355
+      },
+      {
+        "path": "samples/bridge/E3_s3_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 1322,
+        "gain": 0.9844835543350295
+      },
+      {
+        "path": "samples/bridge/C3_s2_03.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 1763,
+        "gain": 0.9699107699261824
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0117",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0117.wav",
+    "mode": "polyphon",
+    "chord": "B minor",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_01.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 0,
+        "gain": 0.9413350780273871
+      },
+      {
+        "path": "samples/bridge/C#4_s5_03.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 325,
+        "gain": 1.1328480301127943
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 651,
+        "gain": 1.1284923146391381
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 54,
+        "offset_samples": 976,
+        "gain": 0.9286182728963598
+      },
+      {
+        "path": "samples/bridge/C3_s2_04.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 1301,
+        "gain": 1.099528311866822
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0118",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0118.wav",
+    "mode": "polyphon",
+    "chord": "F major",
+    "notes": [
+      {
+        "path": "samples/bridge/F2_s1_soft_03.flac",
+        "midi_source": 41,
+        "midi_target": 41,
+        "offset_samples": 0,
+        "gain": 1.1572124078145212
+      },
+      {
+        "path": "samples/bridge/C3_s2_03.flac",
+        "midi_source": 48,
+        "midi_target": 48,
+        "offset_samples": 262,
+        "gain": 1.151627511863584
+      },
+      {
+        "path": "samples/bridge/E3_s3_02.flac",
+        "midi_source": 52,
+        "midi_target": 53,
+        "offset_samples": 523,
+        "gain": 0.8384380931887525
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_02.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 785,
+        "gain": 1.013536005309584
+      },
+      {
+        "path": "samples/bridge/B3_s5_03.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 1046,
+        "gain": 0.8270073920749661
+      },
+      {
+        "path": "samples/bridge/E4_s6_soft_01.flac",
+        "midi_source": 64,
+        "midi_target": 65,
+        "offset_samples": 1308,
+        "gain": 0.8002074976662823
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0119",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0119.wav",
+    "mode": "polyphon",
+    "chord": "A sus2",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_03.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.8139353401119663
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 242,
+        "gain": 1.0609030425863422
+      },
+      {
+        "path": "samples/bridge/G3_s4_04.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 484,
+        "gain": 0.8672003394311485
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 726,
+        "gain": 0.8587454939285617
+      },
+      {
+        "path": "samples/bridge/A2_s2_01.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 969,
+        "gain": 1.1292498439800378
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0120",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0120.wav",
+    "mode": "polyphon",
+    "chord": "D sus4",
+    "notes": [
+      {
+        "path": "samples/bridge/D3_s3_04.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 0,
+        "gain": 0.837102430969798
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_02.flac",
+        "midi_source": 55,
+        "midi_target": 57,
+        "offset_samples": 278,
+        "gain": 0.9577926071755017
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_01.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 557,
+        "gain": 0.9029807837295853
+      },
+      {
+        "path": "samples/bridge/G4_s6_03.flac",
+        "midi_source": 67,
+        "midi_target": 67,
+        "offset_samples": 835,
+        "gain": 1.100931565773421
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0121",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0121.wav",
+    "mode": "polyphon",
+    "chord": "E major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_soft_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 0.9858718551429319
+      },
+      {
+        "path": "samples/bridge/B3_s5_03.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 353,
+        "gain": 0.8876756865914529
+      },
+      {
+        "path": "samples/bridge/G3_s4_03.flac",
+        "midi_source": 55,
+        "midi_target": 56,
+        "offset_samples": 706,
+        "gain": 0.883351736574006
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 1059,
+        "gain": 0.8475641392135842
+      },
+      {
+        "path": "samples/bridge/C3_s2_soft_03.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 1412,
+        "gain": 0.8343929400443781
+      },
+      {
+        "path": "samples/bridge/E2_s1_03.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 1764,
+        "gain": 0.8701386045815688
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0122",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0122.wav",
+    "mode": "polyphon",
+    "chord": "E minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.1961553829441929
+      },
+      {
+        "path": "samples/bridge/B3_s5_04.flac",
+        "midi_source": 59,
+        "midi_target": 59,
+        "offset_samples": 379,
+        "gain": 0.854884503116245
+      },
+      {
+        "path": "samples/bridge/G3_s4_soft_04.flac",
+        "midi_source": 55,
+        "midi_target": 55,
+        "offset_samples": 757,
+        "gain": 0.9794918028805002
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 1136,
+        "gain": 0.9571672706788296
+      },
+      {
+        "path": "samples/bridge/C3_s2_02.flac",
+        "midi_source": 48,
+        "midi_target": 47,
+        "offset_samples": 1514,
+        "gain": 1.1902382583313598
+      },
+      {
+        "path": "samples/bridge/E2_s1_soft_04.flac",
+        "midi_source": 40,
+        "midi_target": 40,
+        "offset_samples": 1893,
+        "gain": 1.1491435835096715
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0123",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0123.wav",
+    "mode": "polyphon",
+    "chord": "A major",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_02.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.0624295516380253
+      },
+      {
+        "path": "samples/bridge/C#4_s5_soft_04.flac",
+        "midi_source": 61,
+        "midi_target": 61,
+        "offset_samples": 166,
+        "gain": 1.093890052312232
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_01.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 332,
+        "gain": 1.026568260323858
+      },
+      {
+        "path": "samples/bridge/E3_s3_soft_02.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 498,
+        "gain": 1.1314187699355143
+      },
+      {
+        "path": "samples/bridge/A2_s2_soft_01.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 664,
+        "gain": 1.084213108697071
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0124",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0124.wav",
+    "mode": "polyphon",
+    "chord": "A minor",
+    "notes": [
+      {
+        "path": "samples/bridge/E4_s6_01.flac",
+        "midi_source": 64,
+        "midi_target": 64,
+        "offset_samples": 0,
+        "gain": 1.0406233809824061
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_02.flac",
+        "midi_source": 59,
+        "midi_target": 60,
+        "offset_samples": 106,
+        "gain": 0.9040738621371965
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_04.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 211,
+        "gain": 0.9674624349259207
+      },
+      {
+        "path": "samples/bridge/E3_s3_03.flac",
+        "midi_source": 52,
+        "midi_target": 52,
+        "offset_samples": 317,
+        "gain": 1.130644593863172
+      },
+      {
+        "path": "samples/bridge/A2_s2_soft_03.flac",
+        "midi_source": 45,
+        "midi_target": 45,
+        "offset_samples": 423,
+        "gain": 1.0244892271560178
+      }
+    ]
+  },
+  {
+    "source_group": "freepats_polyphon_0125",
+    "clean_path": "polyphon/Clean/freepats_polyphon_0125.wav",
+    "mode": "polyphon",
+    "chord": "D major",
+    "notes": [
+      {
+        "path": "samples/bridge/G4_s6_02.flac",
+        "midi_source": 67,
+        "midi_target": 66,
+        "offset_samples": 0,
+        "gain": 1.0087673883077013
+      },
+      {
+        "path": "samples/bridge/C#4_s5_02.flac",
+        "midi_source": 61,
+        "midi_target": 62,
+        "offset_samples": 184,
+        "gain": 1.0256380548188893
+      },
+      {
+        "path": "samples/bridge/B3_s5_soft_02.flac",
+        "midi_source": 59,
+        "midi_target": 57,
+        "offset_samples": 367,
+        "gain": 1.070660953003855
+      },
+      {
+        "path": "samples/bridge/D3_s3_soft_03.flac",
+        "midi_source": 50,
+        "midi_target": 50,
+        "offset_samples": 551,
+        "gain": 0.8004269860090989
+      }
+    ]
+  }
+]

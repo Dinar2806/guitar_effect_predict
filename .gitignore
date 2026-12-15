@@ -14,8 +14,17 @@ __pycache__/
 /.codex/
 
 # Local datasets and notebook outputs
-/data/*
-!/data/README.md
-!/data/amazon_synthetic.csv
-!/data/thomann_labels.csv
+/text_sentiment/data/*
+!/text_sentiment/data/README.md
+!/text_sentiment/data/amazon_synthetic.csv
+!/text_sentiment/data/thomann_labels.csv
 /text_sentiment/results/
+
+# Local IDMT archive and generated manifests
+/dataset/
+
+
+/api.txt
+/text_sentiment/temp/
+/text_sentiment/temp.zip
+/audio_working/**/*.wav

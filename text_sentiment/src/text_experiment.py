@@ -93,7 +93,7 @@ def load_data(root=Path(".")):
     missing = [name for name in REQUIRED_FILES if not (root / name).is_file()]
     if missing:
         raise FileNotFoundError(
-            f"В папке {root} отсутствуют входные CSV: {', '.join(missing)}. См. data/README.md."
+            f"В папке {root} отсутствуют входные CSV: {', '.join(missing)}. См. text_sentiment/data/README.md."
         )
     train = _load_reviews(root, "amazon_train.csv")
     test = _load_reviews(root, "amazon_test.csv")
